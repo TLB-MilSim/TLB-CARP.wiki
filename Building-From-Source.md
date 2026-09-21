@@ -83,6 +83,5 @@ quietly drop one, and `--check` verifies without writing.
 ## Contributing
 
 Branch, pull request, squash merge, and nothing merges until it has been checked — see
-[CONTRIBUTING.md](https://github.com/TLB-MilSim/TLB-CARP/blob/main/CONTRIBUTING.md).
-AI agents get the short version in
-[AGENTS.md](https://github.com/TLB-MilSim/TLB-CARP/blob/main/AGENTS.md).
+[CONTRIBUTING.md](https://github.com/TLB-MilSim/TLB-CARP/blob/main/CONTRIBUTING.md), which
+is the whole rulebook.
