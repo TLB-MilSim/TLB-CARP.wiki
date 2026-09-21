@@ -18,7 +18,7 @@ CARP picks one of three mechanisms, in this order:
 
 A derived hold is fine, because nothing ballistic depends on where a load sits — it rides
 attached until release, and the *release* point is what the solver is calibrated against.
-A mission maker can override the hold with `USAFDC_loadPos`; see
+A mission maker can override the hold with `TLB_CARP_loadPos`; see
 [Mission Making](Mission-Making#aircraft).
 
 ## The four cargo sources

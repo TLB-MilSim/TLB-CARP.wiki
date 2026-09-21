@@ -8,6 +8,37 @@ summary, newest first.
 
 ---
 
+## Unreleased
+
+**Every scripting symbol is now `TLB_CARP_` instead of `USAFDC_`.** The prefix was the
+old product name — USAF Drop Computer — and it outlived the rename to TLB CARP by a
+long way. 426 symbols, and the addon path inside the PBO with them: `x\usafdc\addons\drop_computer`
+became `x\tlbcarp\addons\drop_computer`.
+
+What this means if you run a server or write missions:
+
+- **`cba_settings.sqf` needs the new prefix.** `force USAFDC_setting_requireComputer`
+  does not error, it simply stops doing anything — so this is worth doing deliberately
+  rather than discovering later.
+- **Script hooks renamed too**: `USAFDC_dropPos` and `USAFDC_loadPos` are now
+  `TLB_CARP_dropPos` and `TLB_CARP_loadPos`.
+- **Do not mix builds in one aircraft.** A pre-rename client keeps its shared record
+  under the old variable, which the new build never reads — both crews would see a
+  perfectly coherent CARP and never see each other. Opening the panel now says so when
+  it detects one, because the existing version warning cannot: that version number
+  travels inside the record that is no longer being read.
+
+Also: the 24 compiled `.sqfc` files were deleted. Each had the old names compiled in
+and shadowed the `.sqf` beside it, so any survivor would have silently run pre-rename
+code.
+
+**Source-verified, not yet loaded in Arma.** A rename that misses one of the three
+places the addon path is written fails silently: the PBO mounts where nothing is
+looking, and every function is nil with nothing in the RPT to explain it. The test
+suite pins all three against each other, but confirm the addon loads before flying it.
+
+---
+
 ## 1.0.0
 
 The first public release. What it contains, by the area it changed:
@@ -90,7 +121,7 @@ This is the process, so entries stay consistent whoever writes them.
 The release notes on GitHub come from **the commit body of the tag**, and after a squash
 merge that body is whatever the release pull request's description was. So:
 
-1. Bump `USAFDC_VERSION` in `addon/functions/fn_postInit.sqf`.
+1. Bump `TLB_CARP_VERSION` in `addon/functions/fn_postInit.sqf`.
 2. Build and verify:
    ```bash
    python tools/build_release.py --version <x.y.z.0> --label <slug>

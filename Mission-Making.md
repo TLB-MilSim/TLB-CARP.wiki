@@ -45,10 +45,10 @@ Two escape hatches for unusual airframes:
 
 ```sqf
 // Where a load leaves the aircraft from, in model coordinates.
-aircraft setVariable ["USAFDC_dropPos", [0, -30, -5], true];
+aircraft setVariable ["TLB_CARP_dropPos", [0, -30, -5], true];
 
 // Where a loaded vehicle rides inside the hold.
-aircraft setVariable ["USAFDC_loadPos", [0, -8, -2], true];
+aircraft setVariable ["TLB_CARP_loadPos", [0, -8, -2], true];
 ```
 
 Without them CARP derives the hold and the release point from the aircraft's bounding box,
@@ -87,9 +87,9 @@ Most missions need none of this, but it exists:
 
 | Variable | On | Meaning |
 | --- | --- | --- |
-| `USAFDC_dropPos` | aircraft | Release offset override, model coordinates |
-| `USAFDC_loadPos` | aircraft | Cargo hold position override |
-| `USAFDC_carpRecord` | aircraft | The crew's shared drop record. Read it; do not write it — the server owns it |
+| `TLB_CARP_dropPos` | aircraft | Release offset override, model coordinates |
+| `TLB_CARP_loadPos` | aircraft | Cargo hold position override |
+| `TLB_CARP_carpRecord` | aircraft | The crew's shared drop record. Read it; do not write it — the server owns it |
 
 ## Checking a mission before you ship it
 

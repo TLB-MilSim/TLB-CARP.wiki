@@ -60,10 +60,16 @@ signature verification off instead.
 Anything marked **Server** on the [Settings](Settings) page can be pinned in the server's
 `cba_settings.sqf`:
 
+> **The prefix changed after 1.0.0.** Every CARP variable was `USAFDC_setting_...`
+> in 1.0.0 and is `TLB_CARP_setting_...` from the next release on. If your
+> `cba_settings.sqf` was written against 1.0.0, update the prefix when you update the
+> mod — a `force` line naming a setting that does not exist is not an error, it simply
+> does nothing.
+
 ```sqf
-force USAFDC_setting_requireComputer = true;
-force USAFDC_setting_jumpOpenAglM = 800;
-force USAFDC_setting_jpadsStickSpacingM = 50;
+force TLB_CARP_setting_requireComputer = true;
+force TLB_CARP_setting_jumpOpenAglM = 800;
+force TLB_CARP_setting_jpadsStickSpacingM = 50;
 ```
 
 ## Checking it worked
