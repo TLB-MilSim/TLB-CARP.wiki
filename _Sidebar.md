@@ -24,5 +24,6 @@
 
 **Project**
 - [Changelog](Changelog)
+- [Building From Source](Building-From-Source)
 - [Repository](https://github.com/TLB-MilSim/TLB-CARP)
 - [Releases](https://github.com/TLB-MilSim/TLB-CARP/releases)
