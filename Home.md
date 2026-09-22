@@ -63,7 +63,7 @@ matter — read it before quoting a figure.
 
 ## Links
 
-- [Repository](https://github.com/TLB-MilSim/TLB-CARP) · [Releases](https://github.com/TLB-MilSim/TLB-CARP/releases) · [Issues](https://github.com/TLB-MilSim/TLB-CARP/issues)
+- [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3806212403) · [Repository](https://github.com/TLB-MilSim/TLB-CARP) · [Releases](https://github.com/TLB-MilSim/TLB-CARP/releases) · [Issues](https://github.com/TLB-MilSim/TLB-CARP/issues)
 - [Changelog](Changelog)
 - [Contributing](https://github.com/TLB-MilSim/TLB-CARP/blob/main/CONTRIBUTING.md)
 - Discord: [discord.gg/TLBMilSim](https://discord.gg/TLBMilSim)

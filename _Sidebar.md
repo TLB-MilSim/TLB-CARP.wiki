@@ -23,6 +23,7 @@
 - [Troubleshooting](Troubleshooting)
 
 **Project**
+- [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3806212403)
 - [Changelog](Changelog)
 - [Building From Source](Building-From-Source)
 - [Repository](https://github.com/TLB-MilSim/TLB-CARP)

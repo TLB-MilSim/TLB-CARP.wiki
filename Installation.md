@@ -14,7 +14,7 @@ sequence itself.
 
 ## Clients
 
-Subscribe on the Steam Workshop, or download a release from
+**[Subscribe on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3806212403)**, or download a release from
 [Releases](https://github.com/TLB-MilSim/TLB-CARP/releases) and unpack `@TLB_CARP_System`
 into your Arma 3 folder. Tick it in the launcher.
 
